@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>个人价值投资研究 Skills PRD 概览</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --border: #d0d7de;
+      --muted-border: #d8dee4;
+      --text: #24292f;
+      --muted: #57606a;
+      --surface: #ffffff;
+      --subtle: #f6f8fa;
+      --accent: #0969da;
+      --danger: #cf222e;
+      --success: #1a7f37;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #eef2f6;
+      color: var(--text);
+    }
+
+    .canvas {
+      width: 1440px;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      background: var(--surface);
+      box-shadow: 0 12px 36px rgba(31, 35, 40, 0.08);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 10px 0 24px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .panel {
+      border: 1px solid var(--muted-border);
+      border-radius: 10px;
+      padding: 18px;
+      background: var(--subtle);
+    }
+
+    .panel h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+    }
+
+    .item {
+      display: grid;
+      grid-template-columns: 30px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding: 12px 0;
+      border-top: 1px solid var(--muted-border);
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .item:first-of-type {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .pain .badge {
+      background: var(--danger);
+    }
+
+    .solution .badge {
+      background: var(--success);
+    }
+
+    .item strong {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 17px;
+    }
+
+    .flow-title {
+      margin: 0 0 14px;
+      font-size: 20px;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+    }
+
+    .step {
+      position: relative;
+      min-height: 134px;
+      border: 1px solid var(--muted-border);
+      border-radius: 10px;
+      padding: 14px;
+      background: #fff;
+    }
+
+    .step:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: -10px;
+      width: 16px;
+      height: 2px;
+      background: var(--accent);
+      transform: translateY(-50%);
+      z-index: 2;
+    }
+
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: #ddf4ff;
+      color: #0969da;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 16px;
+    }
+
+    .step span {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .footer {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .metric {
+      border: 1px solid var(--muted-border);
+      border-radius: 10px;
+      padding: 12px;
+      background: #fff;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main class="canvas">
+    <h1>个人价值投资研究 Skills：核心痛点与方案</h1>
+    <p class="subtitle">把个人每周价值投资研究、决策和复盘框架，沉淀为 Codex 可执行的 Skills、Workflow、Prompt Template 和本地工具。</p>
+
+    <section class="grid" aria-label="核心痛点与对应方案">
+      <div class="panel pain">
+        <h2>用户核心痛点</h2>
+        <div class="item">
+          <span class="badge">1</span>
+          <div><strong>信息整理成本高</strong>每周要手动查看持仓、自选、现金、行情、估值、财务和公告。</div>
+        </div>
+        <div class="item">
+          <span class="badge">2</span>
+          <div><strong>买卖缺少纪律</strong>容易受盈亏和短期表现影响，缺少稳定的仓位与交易规则。</div>
+        </div>
+        <div class="item">
+          <span class="badge">3</span>
+          <div><strong>研究质量不稳定</strong>逐股分析容易漏掉风险、反向证据、退出条件或同业参照。</div>
+        </div>
+        <div class="item">
+          <span class="badge">4</span>
+          <div><strong>复盘沉淀不足</strong>每周判断、执行状态和后续表现没有形成连续记录。</div>
+        </div>
+      </div>
+
+      <div class="panel solution">
+        <h2>对应解决方案</h2>
+        <div class="item">
+          <span class="badge">1</span>
+          <div><strong>本地 OCR + 公开数据</strong>从东方财富截图提取持仓、自选、现金，并补齐研究证据。</div>
+        </div>
+        <div class="item">
+          <span class="badge">2</span>
+          <div><strong>投资纪律共建</strong>Codex 提议，用户确认，形成可执行的 policy 硬约束。</div>
+        </div>
+        <div class="item">
+          <span class="badge">3</span>
+          <div><strong>证据驱动报告</strong>每只个股覆盖行情、估值、财务、公告、行业、反向证据和退出条件。</div>
+        </div>
+        <div class="item">
+          <span class="badge">4</span>
+          <div><strong>结构化复盘</strong>每条建议有稳定 ID、状态和下周持仓校验，形成连续闭环。</div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="用户每周操作动线">
+      <h2 class="flow-title">用户每周操作动线</h2>
+      <div class="flow">
+        <div class="step">
+          <div class="step-number">1</div>
+          <strong>准备截图</strong>
+          <span>持仓、自选、资产/现金三类东方财富截图。</span>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <strong>OCR 提取</strong>
+          <span>本地识别为草稿表，先不进入正式研究。</span>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <strong>人工确认</strong>
+          <span>修正代码、数量、价格、现金等关键字段。</span>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <strong>生成证据包</strong>
+          <span>补齐行情、估值、财务、公告、行业和反向证据。</span>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <strong>Codex 编排</strong>
+          <span>检查异常，按 Workflow 和 Prompt 生成分析。</span>
+        </div>
+        <div class="step">
+          <div class="step-number">6</div>
+          <strong>输出与复盘</strong>
+          <span>产出周报、计划级操作方案，并在下周校验状态。</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer" aria-label="第一版约束">
+      <div class="metric"><strong>输入门槛</strong>三类截图缺一不可，OCR 后必须人工确认。</div>
+      <div class="metric"><strong>资产范围</strong>第一版只研究 A 股个股，ETF/基金仅保留事实。</div>
+      <div class="metric"><strong>输出粒度</strong>计划级建议：方向、条件、金额/股数、仓位、分批、复盘。</div>
+      <div class="metric"><strong>质量底线</strong>数据错、逻辑空、纪律乱、风险漏均阻塞建议。</div>
+    </section>
+  </main>
+</body>
+</html>
